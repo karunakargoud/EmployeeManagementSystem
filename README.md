@@ -1,0 +1,2 @@
+# EmployeeManagementSystem
+EmployeeManagementSystem using froentend technologies React+typescript
